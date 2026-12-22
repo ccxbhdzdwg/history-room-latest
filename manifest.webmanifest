@@ -1,0 +1,23 @@
+{
+ "name": "研习室 · 中国近现代史纲要",
+ "short_name": "近代史研习室",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F4F7F7",
+ "theme_color": "#D50272",
+ "lang": "zh-CN",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
